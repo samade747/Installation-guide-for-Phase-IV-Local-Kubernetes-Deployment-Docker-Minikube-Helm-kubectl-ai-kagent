@@ -55,10 +55,8 @@ Before installing the required tools on Windows, ensure the following:
 - OR Windows 11 Pro, Enterprise, or Education (64-bit)
 - Home editions may work but are not recommended
 
-### 2. Enable Virtualization in BIOS
-- Restart your computer and enter BIOS/UEFI settings
-- Enable Intel VT-x or AMD-V virtualization technology
-- Save settings and restart
+### 2. Enable Virtualization in BIOS (default ok)
+
 
 ### 3. Enable Windows Features
 - **WSL 2 (Windows Subsystem for Linux)**: Required for Docker Desktop
