@@ -1,6 +1,6 @@
 # Phase IV Installation Guide: Kubernetes Deployment
 
-This guide provides step-by-step instructions for installing all required tools for Phase IV Kubernetes deployment of the AI-Powered Todo Chatbot.
+This guide provides step-by-step instructions for installing all required tools for Phase IV Kubernetes deployment 
 
 ## Profile Information
 
@@ -205,14 +205,16 @@ This guide provides step-by-step instructions for installing all required tools 
 
 
 
-You can use Gemini only, Qwen only, or BOTH together.
+
 
 ![Profile Views](https://komarev.com/ghpvc/?username=samade747&style=flat-square)
 
 ![GitHub Followers](https://img.shields.io/github/followers/samade747?label=Followers&style=social)  
 
 ![GitHub Stars](https://img.shields.io/github/stars/samade747?label=Stars&style=social)
+# Phase IV Installation Guide: Kubernetes Deployment
 
+This guide provides step-by-step instructions for installing all required tools for Phase IV Kubernetes deployment 
 
 ## Prerequisites
 
